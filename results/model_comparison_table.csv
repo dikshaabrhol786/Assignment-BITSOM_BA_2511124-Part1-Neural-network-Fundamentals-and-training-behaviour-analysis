@@ -1,0 +1,4 @@
+Experiment,Hidden Neurons,Activation,Epochs,Batch Size,Accuracy
+Exp 1,16,relu,20,32,0.9825000166893005
+Exp 2,32,relu,30,16,0.9825000166893005
+Exp 3,64,tanh,40,32,0.9775000214576721
